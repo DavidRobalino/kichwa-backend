@@ -1,0 +1,202 @@
+import { QuestionType } from 'src/evaluations/entities/Question.entity';
+import { ILesson } from '../types';
+
+export const Lesson2: ILesson = {
+  title: 'Ishkay Yachay',
+  description:
+    'En esta unidad aprenderá como usar los adjetivos demostrativos y los pronombres posesivos al hacer oraciones. ',
+  picture: '/static/images/leccion-2.png',
+  order: 2,
+  isDraft: false,
+  glossaries: [
+    {
+      title: 'Adjetivos demostrativos',
+      content: [
+        { spanish: 'Esta/Este/Esto', kichwa: 'Kay' },
+        { spanish: 'Esa/Ese/Eso', kichwa: 'Chay' },
+        { spanish: 'Estas/Estos', kichwa: 'Kaykuna' },
+        { spanish: 'Esas/Esos', kichwa: 'Chaykuna' },
+      ],
+    },
+    {
+      title: 'Pronombres posesivos',
+      content: [
+        { spanish: 'Mi', kichwa: 'Ñukapa' },
+        { spanish: 'Tú (Singular Familiar)', kichwa: 'Kanpa' },
+        { spanish: 'Su (Singular Formal)', kichwa: 'Kikinpa' },
+        { spanish: 'Su', kichwa: 'Paypa' },
+        { spanish: 'Nuestro', kichwa: 'Ñukanchikpa' },
+        { spanish: 'De ustedes (plural familiar)', kichwa: 'Kankunapa' },
+        { spanish: 'De ustedes (plural formal)', kichwa: 'Kikinkunapa' },
+        { spanish: 'De ellos', kichwa: 'Paykunapa' },
+      ],
+    },
+    {
+      title: 'Vocabulario familia',
+      content: [
+        { spanish: 'Papá', kichwa: 'Yaya' },
+        { spanish: 'Mamá', kichwa: 'Mama' },
+        { spanish: 'Padres', kichwa: 'Taytamamakuna' },
+        { spanish: 'Esposo', kichwa: 'Cusa' },
+        { spanish: 'Esposa/mujer', kichwa: 'Warmi' },
+        { spanish: 'Hombre', kichwa: 'Jari' },
+        { spanish: 'Niño', kichwa: 'Wahua' },
+        { spanish: 'Amigo', kichwa: 'Mashi' },
+        { spanish: 'Familia', kichwa: 'Familia' },
+        { spanish: 'Hijo', kichwa: 'Churi' },
+        { spanish: 'Hija', kichwa: 'Ushushi' },
+        { spanish: 'Abuelo', kichwa: 'Hatun yaya' },
+        { spanish: 'Abuela', kichwa: 'Hatun Mama' },
+        { spanish: 'Nuera', kichwa: 'Kachun' },
+      ],
+    },
+    {
+      title: 'Colores',
+      content: [
+        { spanish: 'Blanco', kichwa: 'Yuraj' },
+        { spanish: 'Rojo', kichwa: 'Puca' },
+        { spanish: 'Amarillo', kichwa: 'Killu' },
+        { spanish: 'Amarillo Claro', kichwa: 'Chawa Killu' },
+        { spanish: 'Negro', kichwa: 'Yana' },
+        { spanish: 'Rosado', kichwa: 'Waminisi' },
+        { spanish: 'Azul', kichwa: 'Ankas' },
+        { spanish: 'Azul marino', kichwa: 'Yanalla Ankas' },
+        { spanish: 'Celeste', kichwa: 'Chawa Ankas' },
+        { spanish: 'Verde', kichwa: 'Waylla' },
+        { spanish: 'Verde Claro', kichwa: 'Chawa Waylla' },
+        { spanish: 'Naranja', kichwa: 'Kishpu' },
+        { spanish: 'Café', kichwa: 'Paku' },
+        { spanish: 'Morado', kichwa: 'Maywa' },
+        { spanish: 'Plomo', kichwa: 'Suku' },
+      ],
+    },
+    {
+      title: 'Sustantivos',
+      content: [
+        { spanish: 'Justicia', kichwa: 'Cashcata rurana' },
+        { spanish: 'Fe', kichwa: 'Crina' },
+        { spanish: 'Verdad', kichwa: 'Ama llullushpa' },
+        { spanish: 'Hambre', kichwa: 'Yaricay' },
+        { spanish: 'Pobreza', kichwa: 'Huajcha' },
+        { spanish: 'Riqueza', kichwa: 'Charij' },
+        { spanish: 'Dulce', kichwa: 'Mishki' },
+        { spanish: 'Guerra', kichwa: 'Macanacuna' },
+        { spanish: 'Sueño', kichwa: 'Muscuy' },
+        { spanish: 'Miedo', kichwa: 'Manchay' },
+        { spanish: 'Terror', kichwa: 'Manchay' },
+        { spanish: 'Inteligencia', kichwa: 'Yachaysapa' },
+        { spanish: 'Pensamiento', kichwa: 'Yuyay' },
+        { spanish: 'Amor', kichwa: 'C´uyay' },
+        { spanish: 'Dolor', kichwa: 'Nanay' },
+        { spanish: 'Mentira', kichwa: 'Llulla' },
+        { spanish: 'Contento', kichwa: 'Cushilla' },
+        { spanish: 'País, región, pueblo', kichwa: 'Llacta' },
+        { spanish: 'Nombre', kichwa: 'Shuti' },
+        { spanish: 'Problema/tristeza', kichwa: 'Llaki' },
+        { spanish: 'Valentía', kichwa: 'Valishca' },
+        { spanish: 'Muerte', kichwa: 'Wañuy' },
+        { spanish: 'Hambre', kichwa: 'Yarikay' },
+        { spanish: 'Pelea/Guerra', kichwa: 'Makanakuy' },
+      ],
+    },
+  ],
+  resources: [
+    {
+      name: 'Adjetivos demostrativos',
+      url: '/static/pdfs/lesson-2/adjetivos-demostrativos.pdf',
+    },
+    {
+      name: 'Pronombres posesivos',
+      url: '/static/pdfs/lesson-2/pronombres-posesivos.pdf',
+    },
+    {
+      name: 'Vocabulario familia',
+      url: '/static/pdfs/lesson-2/vocabulario-familia.pdf',
+    },
+    { name: 'Colores', url: '/static/pdfs/lesson-2/colores.pdf' },
+    { name: 'Sustantivos', url: '/static/pdfs/lesson-2/sustantivos.pdf' },
+  ],
+  evaluations: [
+    {
+      title: 'Lección 2',
+      description: 'Descripción 2',
+      questions: [
+        {
+          title: 'Ñuka  ________. (Mi papá)',
+          type: QuestionType.COMPLETE,
+          options: [{ text: 'yaya', isRight: true }],
+        },
+        {
+          title: '_____ cusa. (Tú esposo)',
+          type: QuestionType.COMPLETE,
+          options: [{ text: 'kampa', isRight: true }],
+        },
+        {
+          title: 'Paypa ______. (Su hijo)',
+          type: QuestionType.COMPLETE,
+          options: [{ text: 'churi', isRight: true }],
+        },
+        {
+          title: 'Sisa _____. (Flor Blanco)',
+          type: QuestionType.COMPLETE,
+          options: [{ text: 'yuraj', isRight: true }],
+        },
+        {
+          title: 'Allku _____ (Perro Negro)',
+          type: QuestionType.COMPLETE,
+          options: [{ text: 'yana', isRight: true }],
+        },
+        {
+          title: 'Abuelo se dice :',
+          type: QuestionType.MULTIPLE_CHOICE,
+          options: [
+            { text: 'mashi', isRight: false },
+            { text: 'cusa', isRight: false },
+            { text: 'hatun yaya', isRight: true },
+            { text: 'hatun ya', isRight: false },
+          ],
+        },
+        {
+          title: 'Esposo se dice:',
+          type: QuestionType.MULTIPLE_CHOICE,
+          options: [
+            { text: 'wahua', isRight: false },
+            { text: 'cusa', isRight: true },
+            { text: 'churi', isRight: false },
+            { text: 'cus', isRight: false },
+          ],
+        },
+        {
+          title: 'Amarillo se dice:',
+          type: QuestionType.MULTIPLE_CHOICE,
+          options: [
+            { text: 'yuraj', isRight: false },
+            { text: 'puca', isRight: false },
+            { text: 'killu', isRight: true },
+            { text: 'kill', isRight: false },
+          ],
+        },
+        {
+          title: 'Dolor se dice:',
+          type: QuestionType.MULTIPLE_CHOICE,
+          options: [
+            { text: 'shuti', isRight: false },
+            { text: 'nanay', isRight: true },
+            { text: 'wañuy', isRight: false },
+            { text: 'nana', isRight: false },
+          ],
+        },
+        {
+          title: 'Hambre se dice:',
+          type: QuestionType.MULTIPLE_CHOICE,
+          options: [
+            { text: 'yarikay', isRight: true },
+            { text: 'makanakuy', isRight: false },
+            { text: 'cushilla', isRight: false },
+            { text: 'makana', isRight: false },
+          ],
+        },
+      ],
+    },
+  ],
+};
